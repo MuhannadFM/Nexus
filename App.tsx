@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import Sidebar from './components/Sidebar';
 import Dashboard from './components/Dashboard';
 import Planner from './components/Planner';
@@ -160,6 +161,8 @@ const App: React.FC = () => {
           {renderContent()}
         </div>
       </main>
+      
+      <Analytics />
     </div>
   );
 };
